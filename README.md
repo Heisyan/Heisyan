@@ -41,7 +41,7 @@
   </a>
 </div>
 <div margin-top:12px;">
-  - 🌱 I’m currently learning **I'm currently learning React and Next.js for advanced front-end development.**
+- 🌱 I’m currently learning **React and Next.js for advanced front-end development.**
 
 - 👯 I’m looking to collaborate on **web development projects, UI/UX design initiatives, or innovative IT solutions that push the boundaries of technology.**
 
